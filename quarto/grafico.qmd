@@ -1,0 +1,8 @@
+Meu gráfico massa:
+```{r}
+#| label: fig-density_mpg
+#| fig-cap: 'Densidade do mpg!'
+lista_graficos$density_mpg
+```
+
+

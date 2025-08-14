@@ -1,0 +1,8 @@
+### Descritiva do motor
+
+```{r}
+#| label: fig_boxplot_motor
+#| fig-cap: 'Motor vrum'
+
+lista_graficos$boxplot_disp_por_cyl
+```

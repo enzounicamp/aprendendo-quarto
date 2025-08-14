@@ -1,0 +1,42 @@
+---
+title: "analise"
+format: pdf
+editor: visual
+bibliography: 'referencias.bib'
+---
+
+# Trabalho bacana carro vrum vrum
+
+Esse é uma trabalho muito bacana[^1] — legal!
+
+[^1]: Muito bacana mesmo.
+
+<!--# Esse é um comentário! -->
+
+```{r}
+source(file.path('main.R'))
+```
+
+```{r}
+#| label: tbl-cars
+#| tbl-cap: Carro maneiro!
+
+kable(dados)
+```
+
+A tabela @tbl-cars nos trás os carros vrum vrum.
+
+{{< include /quarto/descritiva.qmd >}}
+
+Citando uma referência @latex:companion! Bacana.
+
+{{< include /quarto/grafico.qmd >}}
+
+$$
+f_X(x) = \frac{1}{\sqrt{2 \pi \sigma^2}} e^{-\frac{1}{2} \frac{(x - \mu)^2}{\sigma^2}}
+f_Y(y) = 2*y
+$$
+
+{{< pagebreak >}}
+
+## Referências

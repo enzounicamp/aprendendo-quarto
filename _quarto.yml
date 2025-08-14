@@ -1,0 +1,11 @@
+project:
+  title: "default"
+  execute-dir: project
+  output-dir: 'output'
+
+execute: 
+  echo: false
+  warning: false
+  
+lang: pt
+

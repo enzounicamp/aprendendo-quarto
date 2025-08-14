@@ -1,0 +1,11 @@
+{
+  "scripts/documentos/analise.qmd": {
+    "analise.tex": "c32d4ef7"
+  },
+  "quarto/analise.qmd": {
+    "analise.tex": "02a3cfd5"
+  },
+  "quarto/main.qmd": {
+    "main.tex": "7bf23998"
+  }
+}
